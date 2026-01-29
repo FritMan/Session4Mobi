@@ -1,0 +1,39 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="AvaloniaApplication10.RegUserPage">
+
+    <ScrollViewer>
+		
+
+        <StackPanel>
+			
+        
+          <StackPanel Name="UserSp" Grid.Column="1">
+		      <Label Content="Name"/>
+              <TextBox Text="{Binding Name}"/>
+          		      <Label Content="Surname"/>
+              <TextBox Text="{Binding Surname}"/>
+          		      <Label Content="Patronimic"/>
+              <TextBox Text="{Binding Patronimic}"/>
+              <Label Content="Date Birth"/>
+              <TextBox Text="{Binding DateBirth}"/>
+              <Label Content="Phone"/>
+              <TextBox Text="{Binding Phone}" />
+              <Label Content="Email"/>
+              <TextBox Text="{Binding Email}" />
+                            <Label Content="Lgin"/>
+              <TextBox Text="{Binding Login}" />
+              <Label Content="Pasword"/>
+              <TextBox Text="{Binding Password}" />
+          </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Grid.Column="1" Grid.Row="1">
+	            <Button Content="Ok" Name="OkBtn"/>
+              <Button Name="BackBtn" Content="Back"/>
+            </StackPanel>
+        </StackPanel>
+            </ScrollViewer>
+</UserControl>
